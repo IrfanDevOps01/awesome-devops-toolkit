@@ -66,7 +66,7 @@ Here's a curated list of 40+ MCP servers every engineer should know 👇
 | 26 | Puppeteer MCP | Browser automation, scraping | Official (MCP) | https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer |
 | 27 | Postman MCP | API testing, collections | Third-party | https://github.com/postmanlabs/postman-mcp-server |
 | 28 | BrowserTools MCP | Browser debugging, console logs | Third-party | https://github.com/AgentDeskAI/browser-tools-mcp |
-| 29 | SonarQube MCP | Code quality & security scanning | Third-party | https://github.com/9pros/sonarqube-mcp-server |
+| 29 | SonarQube MCP | Code quality & security scanning | Third-party | [https://github.com/9pros/sonarqube-mcp-server](https://modelcontextprotocol.io/docs/getting-started/intro) |
 
 ---
 
