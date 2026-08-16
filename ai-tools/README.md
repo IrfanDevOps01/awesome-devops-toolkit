@@ -204,6 +204,7 @@ Here's a curated list of 150+ AI tools every engineer should know 👇
 | 129 | QA Wolf | AI + human QA-as-a-service | QA Wolf | https://www.qawolf.com |
 | 130 | Codium AI (Qodo) | AI test generation for code | Qodo | https://www.qodo.ai |
 | 131 | Checkly | AI-powered synthetic monitoring & testing | Checkly | https://www.checklyhq.com |
+| 132 | Agent QA | Natural-language web and mobile application testing via CLI and MCP | Vostride | https://github.com/vostride/agent-qa |
 
 ---
 
@@ -211,14 +212,14 @@ Here's a curated list of 150+ AI tools every engineer should know 👇
 
 | # | Name | Use Case | Provider | URL |
 |---|------|----------|----------|-----|
-| 132 | Amazon Q Developer (CLI) | AI-powered terminal, AWS CLI assistance | AWS | https://aws.amazon.com/q/developer/ |
-| 133 | Kubiya | AI-powered DevOps workflows & automation | Kubiya | https://www.kubiya.ai |
-| 134 | Harness AIDA | AI DevOps assistant for CI/CD | Harness | https://www.harness.io |
-| 135 | Env0 | AI-assisted IaC management | Env0 | https://www.env0.com |
-| 136 | Firefly | AI cloud asset management & IaC generation | Firefly | https://www.firefly.ai |
-| 137 | Spacelift | AI-powered IaC orchestration | Spacelift | https://spacelift.io |
-| 138 | Warp AI | AI-powered terminal with command suggestions | Warp | https://www.warp.dev |
-| 139 | Fig (now Amazon Q CLI) | AI terminal autocomplete → merged into Amazon Q | AWS | https://aws.amazon.com/q/developer/ |
+| 133 | Amazon Q Developer (CLI) | AI-powered terminal, AWS CLI assistance | AWS | https://aws.amazon.com/q/developer/ |
+| 134 | Kubiya | AI-powered DevOps workflows & automation | Kubiya | https://www.kubiya.ai |
+| 135 | Harness AIDA | AI DevOps assistant for CI/CD | Harness | https://www.harness.io |
+| 136 | Env0 | AI-assisted IaC management | Env0 | https://www.env0.com |
+| 137 | Firefly | AI cloud asset management & IaC generation | Firefly | https://www.firefly.ai |
+| 138 | Spacelift | AI-powered IaC orchestration | Spacelift | https://spacelift.io |
+| 139 | Warp AI | AI-powered terminal with command suggestions | Warp | https://www.warp.dev |
+| 140 | Fig (now Amazon Q CLI) | AI terminal autocomplete → merged into Amazon Q | AWS | https://aws.amazon.com/q/developer/ |
 
 ---
 
@@ -226,12 +227,12 @@ Here's a curated list of 150+ AI tools every engineer should know 👇
 
 | # | Name | Use Case | Provider | URL |
 |---|------|----------|----------|-----|
-| 140 | Amazon Q in QuickSight | AI-powered BI dashboards & NL queries | AWS | https://aws.amazon.com/quicksight/ |
-| 141 | Databricks AI | AI/ML on lakehouse architecture | Databricks | https://www.databricks.com |
-| 142 | Snowflake Cortex | AI functions on Snowflake data | Snowflake | https://www.snowflake.com |
-| 143 | Julius AI | AI data analysis & visualization | Julius | https://julius.ai |
-| 144 | Obviously AI | No-code ML predictions | Obviously AI | https://www.obviously.ai |
-| 145 | Hex AI | AI-powered data notebooks & analytics | Hex | https://hex.tech |
+| 141 | Amazon Q in QuickSight | AI-powered BI dashboards & NL queries | AWS | https://aws.amazon.com/quicksight/ |
+| 142 | Databricks AI | AI/ML on lakehouse architecture | Databricks | https://www.databricks.com |
+| 143 | Snowflake Cortex | AI functions on Snowflake data | Snowflake | https://www.snowflake.com |
+| 144 | Julius AI | AI data analysis & visualization | Julius | https://julius.ai |
+| 145 | Obviously AI | No-code ML predictions | Obviously AI | https://www.obviously.ai |
+| 146 | Hex AI | AI-powered data notebooks & analytics | Hex | https://hex.tech |
 
 ---
 
@@ -239,21 +240,21 @@ Here's a curated list of 150+ AI tools every engineer should know 👇
 
 | # | Name | Use Case | Provider | URL |
 |---|------|----------|----------|-----|
-| 146 | Amazon Bedrock Agents | Build AI agents with AWS services | AWS | https://aws.amazon.com/bedrock/agents/ |
-| 147 | OpenAI Agents SDK | Build multi-agent AI systems | OpenAI | https://github.com/openai/openai-agents-python |
-| 148 | Claude Code | Anthropic's agentic coding tool for terminal | Anthropic | https://docs.anthropic.com/en/docs/claude-code |
-| 149 | AutoGPT | Autonomous AI agent framework | Open Source | https://github.com/Significant-Gravitas/AutoGPT |
-| 150 | CrewAI | Multi-agent AI orchestration | CrewAI | https://www.crewai.com |
-| 151 | LangChain | LLM application framework | LangChain | https://www.langchain.com |
-| 152 | LangGraph | Stateful multi-agent workflows | LangChain | https://www.langchain.com/langgraph |
-| 153 | n8n AI | AI workflow automation | n8n | https://n8n.io |
-| 154 | Zapier AI | AI-powered workflow automation | Zapier | https://zapier.com |
-| 155 | Microsoft AutoGen | Multi-agent conversation framework | Microsoft | https://github.com/microsoft/autogen |
-| 156 | Devin | Autonomous AI software engineer | Cognition | https://devin.ai |
-| 157 | OpenHands (ex-OpenDevin) | Open-source AI software engineer | Open Source | https://github.com/All-Hands-AI/OpenHands |
-| 158 | Bolt.new | AI full-stack app builder in browser | StackBlitz | https://bolt.new |
-| 159 | Lovable (ex-GPT Engineer) | AI full-stack web app generator | Lovable | https://lovable.dev |
-| 160 | v0 by Vercel | AI UI component generator (React/Next.js) | Vercel | https://v0.dev |
+| 147 | Amazon Bedrock Agents | Build AI agents with AWS services | AWS | https://aws.amazon.com/bedrock/agents/ |
+| 148 | OpenAI Agents SDK | Build multi-agent AI systems | OpenAI | https://github.com/openai/openai-agents-python |
+| 149 | Claude Code | Anthropic's agentic coding tool for terminal | Anthropic | https://docs.anthropic.com/en/docs/claude-code |
+| 150 | AutoGPT | Autonomous AI agent framework | Open Source | https://github.com/Significant-Gravitas/AutoGPT |
+| 151 | CrewAI | Multi-agent AI orchestration | CrewAI | https://www.crewai.com |
+| 152 | LangChain | LLM application framework | LangChain | https://www.langchain.com |
+| 153 | LangGraph | Stateful multi-agent workflows | LangChain | https://www.langchain.com/langgraph |
+| 154 | n8n AI | AI workflow automation | n8n | https://n8n.io |
+| 155 | Zapier AI | AI-powered workflow automation | Zapier | https://zapier.com |
+| 156 | Microsoft AutoGen | Multi-agent conversation framework | Microsoft | https://github.com/microsoft/autogen |
+| 157 | Devin | Autonomous AI software engineer | Cognition | https://devin.ai |
+| 158 | OpenHands (ex-OpenDevin) | Open-source AI software engineer | Open Source | https://github.com/All-Hands-AI/OpenHands |
+| 159 | Bolt.new | AI full-stack app builder in browser | StackBlitz | https://bolt.new |
+| 160 | Lovable (ex-GPT Engineer) | AI full-stack web app generator | Lovable | https://lovable.dev |
+| 161 | v0 by Vercel | AI UI component generator (React/Next.js) | Vercel | https://v0.dev |
 
 ---
 
